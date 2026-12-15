@@ -1,0 +1,13 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #1f2937; background: #f4f6f8; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.app-shell { min-height: 100vh; }
+.sidebar { background: #183b36 !important; }
+.brand { height: 64px; display: flex; align-items: center; padding: 0 24px; color: #fff; font-size: 22px; font-weight: 700; letter-spacing: .2px; }
+.brand span { color: #8ecdb9; }
+.sidebar .ant-menu-dark, .sidebar .ant-menu-dark .ant-menu-sub { background: #183b36; }
+.topbar { display: flex; align-items: center; padding: 0 32px; background: #fff; border-bottom: 1px solid #e9edf0; }
+.content { padding: 32px; background: #f4f6f8; }
+.content .ant-typography { margin-top: 0; }
+.stat-value { margin-top: 10px; font-size: 30px; font-weight: 650; color: #183b36; }
+@media (max-width: 576px) { .content { padding: 20px; } .topbar { padding: 0 20px; } }

@@ -1,0 +1,1 @@
+"""EcoNotify backend package."""
